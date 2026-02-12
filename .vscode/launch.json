@@ -1,0 +1,80 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "wordBreakProblem",
+      "request": "launch",
+      "mainClass": "TRIES.wordBreakProblem",
+      "projectName": "Java_7c7a752"
+    },
+    {
+      "type": "java",
+      "name": "Prefixproblem",
+      "request": "launch",
+      "mainClass": "TRIES.Prefixproblem",
+      "projectName": "Java_7c7a752"
+    },
+    {
+      "type": "java",
+      "name": "PriorityQUsingJCF",
+      "request": "launch",
+      "mainClass": "HEAPS.PriorityQUsingJCF",
+      "projectName": "Java_7c7a752"
+    },
+    {
+      "type": "java",
+      "name": "FirstNonRepeatChar",
+      "request": "launch",
+      "mainClass": "QUEUE.FirstNonRepeatChar",
+      "projectName": "Java_7c7a752"
+    },
+    {
+      "type": "java",
+      "name": "GettersAndSetters",
+      "request": "launch",
+      "mainClass": "OOPs.GettersAndSetters",
+      "projectName": "Java_7c7a752"
+    },
+    {
+      "type": "java",
+      "name": "RainWaterTrapping",
+      "request": "launch",
+      "mainClass": "RainWaterTrapping",
+      "projectName": "Java_7c7a752"
+    },
+    {
+      "type": "java",
+      "name": "butterfly",
+      "request": "launch",
+      "mainClass": "butterfly",
+      "projectName": "Java_7c7a752"
+    },
+    {
+      "type": "java",
+      "name": "primeRange",
+      "request": "launch",
+      "mainClass": "primeRange",
+      "projectName": "Java_7c7a752"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/drai6/OneDrive/Desktop/Java",
+      "program": "c:/Users/drai6/OneDrive/Desktop/Java/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
