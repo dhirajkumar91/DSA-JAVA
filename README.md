@@ -1,4 +1,4 @@
-# DSA-JAVA — Complete Data Structures & Algorithms in Java
+# 🚀 DSA-JAVA — Complete Data Structures & Algorithms in Java
 
 This repository contains my complete preparation of **Data Structures and Algorithms (DSA)** implemented in **Java**.
 
@@ -6,20 +6,20 @@ It is a structured collection of problems and concepts that I am solving daily t
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-* Full Stack MERN Developer
-* Java + DSA Enthusiast
-* Preparing for software engineering placements
-* Focused on strong problem-solving & clean coding
+* 💻 Full Stack MERN Developer
+* ☕ Java + DSA Enthusiast
+* 🎯 Preparing for software engineering placements
+* 🧠 Focused on strong problem-solving & clean coding
 
 ---
 
-## Repository Structure
+## 📚 Repository Structure
 
 This repository is organized topic-wise for better understanding and revision.
 
-### Basics & Programming Fundamentals
+### 🟢 Basics & Programming Fundamentals
 
 * Basics
 * Conditional Statements
@@ -28,20 +28,20 @@ This repository is organized topic-wise for better understanding and revision.
 * Patterns
 * OOPs
 
-### Arrays & ArrayList
+### 🔵 Arrays & ArrayList
 
 * Arrays
 * 2D Arrays
 * ArrayList
 * Subarray & triplet problems
 
-### Recursion & Backtracking
+### 🟣 Recursion & Backtracking
 
 * Recursion
 * Backtracking
 * Divide & Conquer
 
-### Linked List
+### 🟡 Linked List
 
 * Singly Linked List
 * Operations & problems
@@ -52,49 +52,49 @@ This repository is organized topic-wise for better understanding and revision.
 * Queue
 * Monotonic stack problems
 
-### Trees & BST
+### 🔴 Trees & BST
 
 * Binary Tree
 * Binary Search Tree
 * Tree traversals
 * Tree problems
 
-### Advanced Data Structures
+### 🟤 Advanced Data Structures
 
 * Heaps
 * Hashing
 * Tries
 * Segment Trees
 
-### Graph Algorithms
+### ⚫ Graph Algorithms
 
 * Graph representation
 * BFS & DFS
 * Graph traversal problems
 
-### Dynamic Programming
+### 🟩 Dynamic Programming
 
 * 0/1 Knapsack
 * Subarray problems
 * Classic DP patterns
 
-### Greedy Algorithms
+### 🟦 Greedy Algorithms
 
 * Greedy-based optimization problems
 
-### Sorting & Searching
+### 🟪 Sorting & Searching
 
 * Sorting algorithms
 * Divide and conquer
 
-### Bit Manipulation
+### 🟫 Bit Manipulation
 
 * Bitwise operations
 * Optimization using bits
 
 ---
 
-## Goal of This Repository
+## 🎯 Goal of This Repository
 
 * Master Data Structures & Algorithms
 * Prepare for coding interviews
@@ -104,7 +104,7 @@ This repository is organized topic-wise for better understanding and revision.
 
 ---
 
-## Language Used
+## 💻 Language Used
 
 ```
 Java
@@ -114,7 +114,7 @@ All solutions are written in clean and understandable Java code.
 
 ---
 
-## Current Focus
+## 📈 Current Focus
 
 * Advanced DSA patterns
 * Dynamic Programming
@@ -123,7 +123,7 @@ All solutions are written in clean and understandable Java code.
 
 ---
 
-## Why this repository?
+## ⭐ Why this repository?
 
 This repository serves as:
 
@@ -134,7 +134,7 @@ This repository serves as:
 
 ---
 
-## Future Updates
+## 🔥 Future Updates
 
 I will continue adding:
 
